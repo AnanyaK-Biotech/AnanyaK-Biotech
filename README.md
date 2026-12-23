@@ -28,6 +28,5 @@ M.Sc. Biotechnology | Fungal Biocontrol, Plant-Pathogen Genomics & Bioinformatic
 - [*Fusarium oxysporum* DSUBT UP05 ITS — `PZ288181`](https://www.ncbi.nlm.nih.gov/nuccore/PZ288181)
 - [*Trichoderma asperellum* DSUBT UP08 BioSample — `SAMN57453551`](https://www.ncbi.nlm.nih.gov/biosample/SAMN57453551)
 - [*Trichoderma asperellum* DSUBT UP08 BioProject — `PRJNA1457314`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1457314)
-- [*Trichoderma asperellum* DSUBT UP08 WGS Assembly — `JYFBL000000000`](https://www.ncbi.nlm.nih.gov/nuccore/JYFBL000000000)
 
 </details>
