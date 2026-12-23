@@ -4,9 +4,9 @@ M.Sc. Biotechnology | Fungal Biocontrol, Plant-Pathogen Genomics & Bioinformatic
 " Still learning something new everyday whether sorthing through papers on my laptop or culturing fungi in the lab."
 
 ## 💻 : Featured Projects & Public Records
-### 📌: Standarddization of Micropropagation Protocol for Native *Arachis hypogaea* using Genomically CHaracterized *Trichoderma* spp. for the Biological Control of *Fusarium* Wilt.
+### 📌: Standarddization of Micropropagation Protocol for Native *Arachis hypogaea* using Genomically Characterized *Trichoderma* spp. for the Biological Control of *Fusarium* Wilt.
 <details>
-  <summary><b> Project Description and Key Quantitative Discoveries</b>b></summary>
+  <summary><b> Project Description and Key Quantitative Discoveries </b></summary>
   
 - **Integrated Workflow:** Combined tissue culture of native *Arachis hypogaea*, ITS molecular barcoading ('Chromas', 'BLASTn', 'MEGA12'), dual culture and agar well diffusion assays ('ImageJ'), GC-MS metabolite profiling, Illumina whole genome Analysis ('SPAdes', 'BUSCO', 'AUGUSTUS', v6.1.1, 'InterProScan'), and CRD pot trial with PAL assay ('GraghPad Prism 11.02', ' OPSTAT').
 - **Key Quantitative Discoveries:**
