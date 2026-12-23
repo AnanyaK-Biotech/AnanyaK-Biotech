@@ -22,12 +22,12 @@ M.Sc. Biotechnology | Fungal Biocontrol, Plant-Pathogen Genomics & Bioinformatic
 <details>
 <summary><b>Public NCBI Submissions</b></summary>
 
-- [*Arachis hypogaea* ITS — `PX588443.1`](https://nih.gov)
-- [*Trichoderma asperellum* DSUBT UP08 ITS — `PZ276025`](https://nih.gov)
-- [*Trichoderma virens* DSUBT UP07 ITS — `PZ274991`](https://nih.gov)
-- [*Fusarium oxysporum* DSUBT UP05 ITS — `PZ288181`](https://nih.gov)
-- [*Trichoderma asperellum* DSUBT UP08 BioSample — `SAMN57453551`](https://nih.gov)
-- [*Trichoderma asperellum* DSUBT UP08 BioProject — `PRJNA1457314`](https://nih.gov)
-- [*Trichoderma asperellum* DSUBT UP08 WGS Assembly — `JYFBL000000000`](https://nih.gov)
+- [*Arachis hypogaea* ITS — `PX588443.1`](https://www.ncbi.nlm.nih.gov/nuccore/PX588443.1)
+- [*Trichoderma asperellum* DSUBT UP08 ITS — `PZ276025`](https://www.ncbi.nlm.nih.gov/nuccore/PZ276025)
+- [*Trichoderma virens* DSUBT UP07 ITS — `PZ274991`](https://www.ncbi.nlm.nih.gov/nuccore/PZ274991)
+- [*Fusarium oxysporum* DSUBT UP05 ITS — `PZ288181`](https://www.ncbi.nlm.nih.gov/nuccore/PZ288181)
+- [*Trichoderma asperellum* DSUBT UP08 BioSample — `SAMN57453551`](https://www.ncbi.nlm.nih.gov/biosample/SAMN57453551)
+- [*Trichoderma asperellum* DSUBT UP08 BioProject — `PRJNA1457314`](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1457314)
+- [*Trichoderma asperellum* DSUBT UP08 WGS Assembly — `JYFBL000000000`](https://www.ncbi.nlm.nih.gov/nuccore/JYFBL000000000)
 
 </details>
